@@ -1,0 +1,13 @@
+{
+  "name": "hten-package-manager",
+  "version": "0.2.0",
+  "description": "Package manager for the HTEN programming language",
+  "type": "module",
+  "bin": {
+    "hpm": "./src/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}\n
