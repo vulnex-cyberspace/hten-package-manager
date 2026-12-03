@@ -8,11 +8,6 @@
 
 After this repository is created at `vulnex-cyberspace/hten-package-manager`:
 
-```bash
-npm install --global github:vulnex-cyberspace/hten-package-manager
-hpm help
-```
-
 ## Create a project and install a library
 
 ```bash
